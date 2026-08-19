@@ -1,0 +1,7 @@
+llm:
+  groq:
+    provider: "groq"
+    model_name: "deepseek-r1-distill-llama-70b"
+  google:
+    provider: "google"
+    model_name: "gemini-2.0-flash"
