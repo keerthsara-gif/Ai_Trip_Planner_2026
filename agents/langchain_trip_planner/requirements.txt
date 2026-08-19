@@ -1,0 +1,5 @@
+langchain>=0.0.200
+openai
+python-dotenv
+requests
+# Optional (for a web UI / API): fastapi uvicorn
